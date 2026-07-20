@@ -1,0 +1,12 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>System Summary</title></head><body>
+<h1>Sliding-Window XOR FEC</h1>
+<p>The sender forwards frames immediately and transmits XOR parity for adjacent frame pairs. The receiver forwards original packets immediately, suppresses duplicates, caches recent packets and parity, and reconstructs missing packets whenever one neighbour and the associated parity are available.</p>
+<h2>Architecture</h2>
+<pre>Source -> Sender -> Relay -> Receiver -> Player</pre>
+<ul>
+<li>Zero additional sender latency.</li>
+<li>Sliding-window XOR parity.</li>
+<li>Bounded recovery cache.</li>
+<li>No feedback or retransmissions.</li>
+</ul>
+</body></html>
